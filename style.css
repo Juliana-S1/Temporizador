@@ -1,0 +1,84 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-color: #F3F4F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main{
+    background-color: #FFFFFF;
+    width: 60%;
+    height: 700px;
+    padding: 20px;
+    border-radius: 40px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+h2{
+    font-size: 58px;
+    font-weight: 600;
+    color: #0F172A;
+}
+.tempo{
+   color: #0F172A;
+   font-size: 140px;
+   line-height: 0;
+   margin: 50px 0 20px 0;
+   font-weight: 700;
+}
+.texto{
+    display: flex;
+    justify-content: center;
+    width: 300px;
+    gap: 120px;
+}
+div p{
+    font-size: 20px;
+    font-weight: 500;
+    color: #6B7280;
+}
+.botoes{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 50px;
+}
+button{
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFFFFF;
+    cursor: pointer;
+    border: none;
+}
+.iniciar{
+    background-color: #22C55E;
+}
+.iniciar:hover{
+    background-color: #16A34A;
+}
+.pausar{
+    background-color: #fbbf24;
+}
+.pausar:hover{
+    background-color:#F59E0B;
+}
+.resetar{
+    background-color: #Ef4444;
+}
+.resetar:hover{
+    background-color: #DC2626;
+}
+
